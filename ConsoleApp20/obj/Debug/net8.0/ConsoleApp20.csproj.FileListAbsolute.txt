@@ -1,0 +1,14 @@
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\bin\Debug\net8.0\ConsoleApp20.exe
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\bin\Debug\net8.0\ConsoleApp20.deps.json
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\bin\Debug\net8.0\ConsoleApp20.runtimeconfig.json
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\bin\Debug\net8.0\ConsoleApp20.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\bin\Debug\net8.0\ConsoleApp20.pdb
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\obj\Debug\net8.0\ConsoleApp20.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\obj\Debug\net8.0\ConsoleApp20.AssemblyInfoInputs.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\obj\Debug\net8.0\ConsoleApp20.AssemblyInfo.cs
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\obj\Debug\net8.0\ConsoleApp20.csproj.CoreCompileInputs.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\obj\Debug\net8.0\ConsoleApp20.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\obj\Debug\net8.0\refint\ConsoleApp20.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\obj\Debug\net8.0\ConsoleApp20.pdb
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\obj\Debug\net8.0\ConsoleApp20.genruntimeconfig.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp20\obj\Debug\net8.0\ref\ConsoleApp20.dll

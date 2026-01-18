@@ -1,0 +1,14 @@
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.exe
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.deps.json
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.runtimeconfig.json
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\bin\Debug\net8.0\ConsoleApp11.pdb
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.AssemblyInfoInputs.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.AssemblyInfo.cs
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.csproj.CoreCompileInputs.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\obj\Debug\net8.0\refint\ConsoleApp11.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.pdb
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\obj\Debug\net8.0\ConsoleApp11.genruntimeconfig.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\ConsoleApp11\obj\Debug\net8.0\ref\ConsoleApp11.dll

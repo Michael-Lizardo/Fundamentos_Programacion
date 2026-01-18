@@ -1,0 +1,14 @@
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\bin\Debug\net8.0\JugarSolo.exe
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\bin\Debug\net8.0\JugarSolo.deps.json
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\bin\Debug\net8.0\JugarSolo.runtimeconfig.json
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\bin\Debug\net8.0\JugarSolo.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\bin\Debug\net8.0\JugarSolo.pdb
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\obj\Debug\net8.0\JugarSolo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\obj\Debug\net8.0\JugarSolo.AssemblyInfoInputs.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\obj\Debug\net8.0\JugarSolo.AssemblyInfo.cs
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\obj\Debug\net8.0\JugarSolo.csproj.CoreCompileInputs.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\obj\Debug\net8.0\JugarSolo.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\obj\Debug\net8.0\refint\JugarSolo.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\obj\Debug\net8.0\JugarSolo.pdb
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\obj\Debug\net8.0\JugarSolo.genruntimeconfig.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos Fund. Programacion\JugarSolo\obj\Debug\net8.0\ref\JugarSolo.dll
